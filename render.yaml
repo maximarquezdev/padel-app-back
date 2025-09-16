@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: paddle-app-back
+    env: node
+    plan: free
+    buildCommand: npm ci && npm run build:prod
+    startCommand: npm run start:prod
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_OPTIONS
+        value: '--max-old-space-size=512'
+      - key: DB_HOST
+        value: your-production-db-host # Cambiar por tu host de producción
+      - key: DB_PORT
+        value: '5432'
+      - key: DB_USER
+        value: your-production-db-user # Cambiar por tu usuario de producción
+      - key: DB_PASS
+        value: your-production-db-password # Cambiar por tu password de producción
+      - key: DB_NAME
+        value: Paddel_app
+      - key: GOOGLE_CLIENT_ID
+        value: 354577248613-n76ijp2td0ocs2ajhlaarko8eafibs36.apps.googleusercontent.com
+      - key: MAIL_HOST
+        value: smtp.gmail.com
+      - key: MAIL_PORT
+        value: '587'
+      - key: MAIL_SECURE
+        value: 'false'
+      - key: MAIL_USER
+        value: spiluttiniemiliano@gmail.com
+      - key: MAIL_PASS
+        value: iwmr vxah qblg xwsc
+      - key: MAIL_FROM
+        value: spiluttiniemiliano@gmail.com
+      - key: MAIL_FROM_NAME
+        value: Paddel_app
+      - key: PORT
+        value: '10000'

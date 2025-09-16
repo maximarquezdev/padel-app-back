@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activa tu cuenta</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            margin: 0; 
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 20px auto; 
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header { 
+            text-align: center; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 20px; 
+        }
+        .content { padding: 40px 30px; text-align: center; }
+        .activation-code { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white; 
+            padding: 20px 30px; 
+            font-size: 32px; 
+            font-weight: bold; 
+            border-radius: 8px; 
+            margin: 30px 0; 
+            letter-spacing: 5px;
+            display: inline-block;
+        }
+        .footer { 
+            text-align: center; 
+            color: #888; 
+            font-size: 14px; 
+            padding: 30px; 
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 ¡Hola {{userName}}!</h1>
+            <p>Activa tu cuenta para comenzar</p>
+        </div>
+        <div class="content">
+            <p>Gracias por registrarte. Tu código de activación es:</p>
+            <div class="activation-code">{{activationCode}}</div>
+            <p><strong>⏰ Este código expira en 24 horas</strong></p>
+            <p style="color: #666; font-size: 14px;">Si no solicitaste esta cuenta, ignora este email.</p>
+        </div>
+        <div class="footer">
+            <p>© {{year}} Tu App. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</body>
+</html>
+```
+
+
